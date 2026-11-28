@@ -119,3 +119,92 @@ h1, h2, h3 {
 .foto-tinta {
     background: var(--tinta);
 }
+
+
+/* TÍTULO DA PÁGINA */
+
+.titulo-pagina {
+    font-size: 160px;
+    margin-top: 24px;
+}
+
+.subtitulo-pagina {
+    font-size: 22px;
+    max-width: 640px;
+    margin-top: 16px;
+}
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.filtro.ativo {
+    background: var(--tinta);
+    color: var(--branco);
+}
+
+/* LISTA DE OFICINAS */
+
+.lista {
+    margin-top: 40px;
+}
+
+.oficina {
+    padding-block: 32px;
+    border-top: 3px solid var(--tinta);
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* FOTOS */
+
+.oficina .foto {
+    width: 240px;
+    height: 170px;
+    flex-shrink: 0;
+}
+
+/* TEXTO */
+
+.oficina-texto {
+    flex: 1;
+}
+
+.oficina h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+/* ETIQUETAS */
+
+.etiquetas {
+    margin-top: 16px;
+    display: flex;
+    gap: 8px;
+}
+
+.etiqueta {
+    background: var(--branco);
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* DETALHES */
+
+.oficina-detalhes {
+    width: 220px;
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.oficina-detalhes strong {
+    font-size: 17px;
+}
+
+.oficina-detalhes a {
+    margin-top: 10px;
+    font-weight: 700;
+}

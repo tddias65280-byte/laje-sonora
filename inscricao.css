@@ -1,0 +1,288 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --concreto: #E2DFD8;
+    --concreto-escuro: #CBC7BE;
+    --tinta: #0F1E3D;
+    --caixa-dagua: #1F5FBF;
+    --fita: #F3C623;
+    --branco: #FFFFFF;
+
+    --fonte-cartaz: "Big Shoulders", "Arial Narrow", sans-serif;
+    --fonte-texto: "Archivo", Arial, sans-serif;
+}
+
+body {
+    background: var(--concreto);
+    color: var(--tinta);
+    font-family: var(--fonte-texto);
+    font-size: 17px;
+    line-height: 1.55;
+}
+
+a {
+    color: inherit;
+}
+
+h1, h2, h3 {
+    font-family: var(--fonte-cartaz);
+    font-weight: 900;
+    line-height: 0.95;
+}
+
+.conteudo {
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 32px;
+}
+
+/* TOPO */
+
+.topo {
+    padding-block: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--fonte-cartaz);
+    font-size: 34px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    gap: 36px;
+}
+
+.menu a {
+    font-weight: 600;
+    text-decoration: none;
+    padding-bottom: 4px;
+    border-bottom: 4px solid transparent;
+}
+
+.menu a:hover {
+    border-bottom-color: var(--fita);
+}
+
+.menu a.atual {
+    border-bottom-color: var(--fita);
+}
+
+/* TÍTULO */
+
+.titulo-pagina {
+    font-size: 160px;
+    margin-top: 24px;
+}
+
+/* INSCRIÇÃO */
+
+.inscricao {
+    display: flex;
+    gap: 64px;
+    align-items: flex-start;
+    margin-top: 48px;
+}
+
+/* EXPLICAÇÃO */
+
+.explicacao {
+    flex: 1;
+    position: sticky;
+    top: 32px;
+}
+
+.explicacao h2 {
+    font-size: 48px;
+    margin-bottom: 24px;
+}
+
+.explicacao p {
+    margin-bottom: 20px;
+}
+
+.aviso {
+    background: var(--fita);
+    padding: 16px;
+    font-weight: 600;
+}
+
+/* FORMULÁRIO */
+
+.formulario {
+    flex: 1.5;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.linha {
+    display: flex;
+    gap: 20px;
+}
+
+.campo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo label,
+.grupo legend {
+    font-weight: 700;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid var(--tinta);
+    background: var(--branco);
+    color: var(--tinta);
+    font-family: var(--fonte-texto);
+    font-size: 16px;
+    outline: none;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: var(--caixa-dagua);
+}
+
+.campo textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+/* GRUPOS DE OPÇÕES */
+
+.grupo {
+    border: 2px solid var(--tinta);
+    padding: 20px;
+}
+
+.grupo legend {
+    padding-inline: 10px;
+}
+
+.opcoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 12px;
+}
+
+.opcao {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.opcao input {
+    accent-color: var(--caixa-dagua);
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.opcao label {
+    cursor: pointer;
+}
+
+/* BOTÃO */
+
+.botao {
+    display: inline-block;
+    background: var(--tinta);
+    color: var(--branco);
+    font-weight: 700;
+    text-decoration: none;
+    padding: 16px 28px;
+    border: none;
+    font-family: var(--fonte-texto);
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background: var(--caixa-dagua);
+}
+
+/* RODAPÉ */
+
+.rodape {
+    margin-top: 120px;
+    background: var(--tinta);
+    color: var(--concreto);
+    padding-block: 56px;
+}
+
+.rodape-colunas {
+    display: flex;
+    gap: 40px;
+}
+
+.rodape-coluna {
+    flex: 1;
+}
+
+.rodape h4 {
+    font-family: var(--fonte-cartaz);
+    font-size: 28px;
+    color: var(--fita);
+    margin-bottom: 12px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+    .inscricao {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .explicacao {
+        position: static;
+    }
+
+    .titulo-pagina {
+        font-size: 100px;
+    }
+}
+
+@media (max-width: 600px) {
+    .topo {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .menu {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .linha {
+        flex-direction: column;
+    }
+
+    .rodape-colunas {
+        flex-wrap: wrap;
+    }
+
+    .titulo-pagina {
+        font-size: 76px;
+    }
+}
